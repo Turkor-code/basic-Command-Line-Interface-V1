@@ -14,6 +14,5 @@ while (cmd != "exit"):
             os.chdir(cmd[3 :])
         else:
             print(Fore.YELLOW + "Directory does not exit")
-    
-
-
+    elif 'mkdir' in cmd: # CREATE NEW DIRECTORY/FOLDER
+        os.mkdir(os.getcwd() + "\\" + cmd[6:])
